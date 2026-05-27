@@ -15,9 +15,9 @@ namespace Figuras
             InitializeComponent();
             figuras = new Figura[3] 
             {
-                new Circulo(60),
-                new Rectangulo(30,50),
-                new Cuadrado(45),
+                new Circulo(60) { ColorFigura = Color.Red },
+                new Rectangulo(30,50) { ColorFigura = Color.Blue },
+                new Cuadrado(45) { ColorFigura = Color.Green },
             };
 
         }
@@ -25,10 +25,10 @@ namespace Figuras
         private void button1_Click(object sender, EventArgs e)
         {
             Graphics gr = pictureBox1.CreateGraphics();
-            Pen pen = new Pen(Color.Red);
             for (int i = 0; i < figuras.Length; i++)
             {
-                figuras[i].Dibujar(pen,gr,i * 100, 50);
+                Pen pen = new Pen(figuras[i].ColorFigura);
+                figuras[i].Dibujar(pen, gr, i * 100, 50);
             }
 
         }

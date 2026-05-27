@@ -5,6 +5,13 @@ namespace Figuras
 {
     public class Figura
     {
+        public Color ColorFigura { get; set; }
+
+        public Figura()
+        {
+            ColorFigura = Color.Black;
+        }
+
         public virtual void Dibujar(Pen pen, Graphics graphics, int x, int y)
         { 
             
