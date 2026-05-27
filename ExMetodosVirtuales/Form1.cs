@@ -13,11 +13,12 @@ namespace Figuras
         public Form1()
         {
             InitializeComponent();
+            int[] factores = { 1, 2, 3 };
             figuras = new Figura[3] 
             {
-                new Circulo(60) { ColorFigura = Color.Red },
-                new Rectangulo(30,50) { ColorFigura = Color.Blue },
-                new Cuadrado(45) { ColorFigura = Color.Green },
+                new Circulo(20 * factores[0]),
+                new Rectangulo(25 * factores[1], 35 * factores[1]),
+                new Cuadrado(30 * factores[2]),
             };
 
         }
