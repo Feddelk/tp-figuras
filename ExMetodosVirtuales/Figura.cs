@@ -69,4 +69,49 @@ namespace Figuras
             graphics.DrawEllipse(pen,x,y, radio, radio);
         }
     }
+
+    public class TrianguloIsosceles : Figura
+    {
+        private int base_;
+        private int altura;
+
+        public TrianguloIsosceles(int base_, int altura)
+        {
+            this.base_ = base_;
+            this.altura = altura;
+        }
+
+        public override void Dibujar(Pen pen, Graphics graphics, int x, int y)
+        {
+            Point[] points = new Point[3]
+            {
+                new Point(x, y + altura),
+                new Point(x + base_ / 2, y),
+                new Point(x + base_, y + altura)
+            };
+            graphics.DrawPolygon(pen, points);
+        }
+    }
+
+    public class TrianguloEquilatero : Figura
+    {
+        private int lado;
+
+        public TrianguloEquilatero(int lado)
+        {
+            this.lado = lado;
+        }
+
+        public override void Dibujar(Pen pen, Graphics graphics, int x, int y)
+        {
+            int altura = (int)(lado * Math.Sqrt(3) / 2);
+            Point[] points = new Point[3]
+            {
+                new Point(x, y + altura),
+                new Point(x + lado / 2, y),
+                new Point(x + lado, y + altura)
+            };
+            graphics.DrawPolygon(pen, points);
+        }
+    }
 }

@@ -13,12 +13,14 @@ namespace Figuras
         public Form1()
         {
             InitializeComponent();
-            int[] factores = { 1, 2, 3 };
-            figuras = new Figura[3] 
+            int[] factores = { 1, 2, 3, 4, 5 };
+            figuras = new Figura[5] 
             {
-                new Circulo(20 * factores[0]),
-                new Rectangulo(25 * factores[1], 35 * factores[1]),
-                new Cuadrado(30 * factores[2]),
+                new Circulo(15 * factores[0]),
+                new Rectangulo(20 * factores[1], 30 * factores[1]),
+                new Cuadrado(20 * factores[2]),
+                new TrianguloIsosceles(25 * factores[3], 35 * factores[3]),
+                new TrianguloEquilatero(25 * factores[4]),
             };
 
         }
@@ -38,7 +40,7 @@ namespace Figuras
                 } while (0.2126 * r + 0.7152 * g + 0.0722 * b > 200);
                 figuras[i].ColorFigura = Color.FromArgb(r, g, b);
                 Pen pen = new Pen(figuras[i].ColorFigura);
-                figuras[i].Dibujar(pen, gr, i * 100, 50);
+                figuras[i].Dibujar(pen, gr, i * 65, 50);
             }
 
         }
