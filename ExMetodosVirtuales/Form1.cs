@@ -13,6 +13,7 @@ namespace Figuras
         public Form1()
         {
             InitializeComponent();
+            pictureBox1.BackColor = Color.WhiteSmoke;
             int[] factores = { 1, 2, 3, 4, 5 };
             figuras = new Figura[5] 
             {
@@ -39,8 +40,8 @@ namespace Figuras
                     b = rnd.Next(256);
                 } while (0.2126 * r + 0.7152 * g + 0.0722 * b > 200);
                 figuras[i].ColorFigura = Color.FromArgb(r, g, b);
-                Pen pen = new Pen(figuras[i].ColorFigura);
-                figuras[i].Dibujar(pen, gr, i * 65, 50);
+                Pen pen = new Pen(figuras[i].ColorFigura, 3);
+                figuras[i].Dibujar(pen, gr, i * 75, 50);
             }
 
         }

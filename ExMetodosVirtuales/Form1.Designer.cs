@@ -39,7 +39,7 @@
             this.dibujarButton.Name = "dibujarButton";
             this.dibujarButton.Size = new System.Drawing.Size(75, 23);
             this.dibujarButton.TabIndex = 0;
-            this.dibujarButton.Text = "Dibujar";
+            this.dibujarButton.Text = "Ejecutar";
             this.dibujarButton.UseVisualStyleBackColor = true;
             this.dibujarButton.Click += new System.EventHandler(this.button1_Click);
             // 
@@ -59,7 +59,7 @@
             this.Controls.Add(this.pictureBox1);
             this.Controls.Add(this.dibujarButton);
             this.Name = "Form1";
-            this.Text = "Ejemplo";
+            this.Text = "Mis Figuras";
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
 
